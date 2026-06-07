@@ -1,0 +1,148 @@
+
+.heart-icon{
+    position: fixed;
+    right: 30px;
+    bottom: 70px;
+    z-index: 5;
+}
+.blue-head{
+    font-size: 12px;
+}.header-img{
+    height:40px;
+    width:90px;
+}
+.header-section ul li a{
+    text-decoration: none;
+    color:black;
+    font-size: 15px;
+    position: relative;
+    
+}
+.header-section ul li a::after{
+position: absolute;
+content: "";
+width:0%;
+height: 1px;
+background: black;
+bottom: 0px;
+left: 0px;
+
+}
+.header-section ul li a:hover:after{
+position: absolute;
+content: "";
+width:100%;
+height:1px;
+background: black;
+bottom: 0px;
+left: 0px;
+}
+
+
+.header-section ul li{
+   padding:20px 15px;
+}
+.header-section ul{
+    display: flex;
+   
+}
+
+.first-img-head{
+    left: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+    
+}
+.trending-row ul li a{
+   text-decoration: none;
+   color: black;
+   font-size: 15px;
+   padding : 10px 25px;
+   position: relative;
+   
+}
+.trending-row ul li a::after{
+position: absolute;
+content: "";
+width:0%;
+height:1px;
+background: black;
+bottom: 0px;
+left: 0px;
+}
+.trending-row ul li a:hover::after{
+    position: absolute;
+content: "";
+width:100%;
+height:1px;
+background: black;
+bottom: 0px;
+left: 0px;
+}
+.cards{
+    font-size: 13px;
+}
+.new-btn{
+    top:5px;
+    left:5px;
+}
+.new-btn button{
+    font-size: 12px;
+}
+.classic-bn{
+    display: flex;
+    flex-direction: column;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50% );
+    justify-content: center;
+    align-items: center;
+}
+.color-txt{
+     top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+   
+}
+.work-out{
+    display: flex;
+ top: 50%;
+ left: 0;
+ right: 0px;
+ transform: translateY(-50% );
+ justify-content: center;
+}
+
+
+.b-footer ul li a{
+  text-decoration: none;
+  color: black;
+   font-size: 15px;
+   padding : 10px 25px;
+   list-style: none;
+   text-transform: capitalize;
+   font-size: 14px;
+  
+}
+.b-footer ul li{
+    list-style: none;
+    padding-bottom:10px;
+}
+.footer-size{
+    font-size: 14px;
+}
+
+.footer-end ul li a{
+     text-decoration: none;
+  color: black;
+   list-style: none;
+   text-transform: capitalize;
+   font-size: 14px;
+   padding-right: 20px;
+}
+.footer-end ul li{
+    list-style: none;
+    
+}
+
